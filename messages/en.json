@@ -1,0 +1,20 @@
+{
+  "Shared": {
+    "appName": "Fin Tji",
+    "links": {
+      "home": "Home",
+      "find": "About Us",
+      "contact": "Contact Us",
+      "help": "Help Us"
+    }
+  },
+  "HomePage": {
+    "title": "Fin Tji",
+    "intro": "Fin Tji helps you find the nearest place you need in seconds.",
+    "description": "With Fin Tji, no more asking around or wasting time. The app shows you the closest services based on your location, with clear details so you can get there quickly and without hassle. Everything is simple, fast, and easy to use so you find what you need instantly.",
+    "searchSection": {
+      "inputPlaceholder": "What are you looking for?",
+      "keywords": "Suggested Keywords"
+    }
+  }
+}
